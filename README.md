@@ -9,7 +9,8 @@
 
 | 운영체제 | 파일 |
 |---|---|
-| macOS (Apple Silicon) | `ShortDramaStudio-<버전>-arm64.dmg` |
+| macOS (Apple Silicon: M1 이후) | `ShortDramaStudio-<버전>-arm64.dmg` |
+| macOS (Intel) | `ShortDramaStudio-<버전>-x64.dmg` |
 | Windows (x64) | `ShortDramaStudio-Setup-<버전>.exe` |
 
 `.zip`, `.blockmap`, `latest*.yml` 파일은 앱의 자동 업데이트가 사용하는 파일입니다. 직접 내려받을 필요가 없습니다.
