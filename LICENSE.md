@@ -1,17 +1,17 @@
-# ShortDrama Studio 최종 사용자 사용권 계약 (EULA)
+# 문트리(Moontree) 최종 사용자 사용권 계약 (EULA)
 
-시행일: 2026년 12월 4일
+시행일: 2026년 12월 18일 (이전 판: 2026년 12월 4일)
 저작권자: Seungwon Go (이하 "저작권자")
 
 **© 2026 Seungwon Go. All rights reserved.**
 
-이 저장소에 게시된 설치 파일과 ShortDrama Studio 소프트웨어(이하 "소프트웨어")는 오픈소스가 아닙니다. 대한민국 저작권법, 국제 저작권 조약 및 이 계약으로 보호되는 **유료 상용 소프트웨어**입니다.
+이 저장소에 게시된 설치 파일과 문트리(Moontree, 이전 이름 ShortDrama Studio) 소프트웨어(이하 "소프트웨어")는 오픈소스가 아닙니다. 대한민국 저작권법, 국제 저작권 조약 및 이 계약으로 보호되는 **유료 상용 소프트웨어**입니다.
 
 소프트웨어를 내려받거나 설치하거나 실행하면 이 계약에 동의한 것으로 봅니다. 동의하지 않으면 소프트웨어를 내려받거나 설치하거나 사용하지 마십시오.
 
 ## 1. 정의
 
-- "소프트웨어": ShortDrama Studio의 실행 파일, 설치 파일, 업데이트, 화면 구성, 아이콘, 문서, 그리고 그 안에 들어 있는 작법·편집 규칙, 프롬프트, 템플릿, 데이터 일체.
+- "소프트웨어": 문트리(Moontree)의 실행 파일, 설치 파일, 업데이트, 화면 구성, 아이콘, 문서, 그리고 그 안에 들어 있는 작법·편집 규칙, 프롬프트, 템플릿, 데이터 일체. 설치 파일과 앱의 이름이 이전 이름(ShortDrama Studio)으로 표시되더라도 같은 소프트웨어입니다.
 - "인증키": 저작권자 또는 저작권자가 지정한 판매처가 발급한 사용 인증 수단.
 - "사용자": 유효한 인증키를 정당하게 취득해 소프트웨어를 사용하는 개인 또는 법인.
 
@@ -60,6 +60,7 @@
 1. 소프트웨어는 인증키의 유효성과 기기 제한을 확인하기 위해 인증 서버와 통신합니다. 이때 인증키, 기기 식별값, 기기 이름과 운영체제·앱 버전 등 기기 정보가 전송될 수 있습니다.
 2. 소프트웨어는 새 버전 확인을 위해 이 저장소에 접속합니다.
 3. 저작권자와 별도의 협약을 맺고 작법 학습 참여에 따로 동의한 사용자(작가 파트너)에 한하여, 그 사용자가 소프트웨어에서 직접 쓰거나 고친 로그라인, 세계관, 캐릭터, 엔딩 맵, 대본의 글과 그에 대응하는 AI 초안이 작법 개선을 위해 저작권자의 서버로 전송됩니다. 이미지, 영상, 음성, API key는 전송하지 않습니다. 참여 중에는 설정 화면에 그 사실과 전송 내역이 표시되며 사용자는 언제든 전송을 멈출 수 있습니다. 동의하지 않은 사용자의 글은 전송하지 않습니다.
+4. 수집하는 정보의 항목, 목적, 보유 기간, 처리 위탁과 이용자의 권리는 개인정보처리방침(https://shortdrama-studio-web.vercel.app/privacy)에 따릅니다.
 
 ## 8. 업데이트
 
@@ -101,7 +102,7 @@
 
 ## English summary (for convenience; the Korean text above governs)
 
-ShortDrama Studio is proprietary, commercial software. **It is not open source.** All rights are reserved by the copyright holder.
+Moontree (formerly ShortDrama Studio) is proprietary, commercial software. **It is not open source.** All rights are reserved by the copyright holder.
 
 - A license is granted only to holders of a valid license key: one key, one device, non-exclusive, non-transferable. Being able to download an installer from this repository grants no license.
 - You may not copy, redistribute, re-host, sell, rent, sublicense or share the software or a license key.
@@ -111,5 +112,6 @@ ShortDrama Studio is proprietary, commercial software. **It is not open source.*
 - The software is provided "as is", without warranty. Liability is limited to the amount paid for the license key.
 - Violation terminates the license immediately, may result in suspension of the key without refund, and may lead to civil and criminal liability.
 - Third-party open-source components remain under their own licenses.
+- Personal data is handled as described in the privacy policy: https://shortdrama-studio-web.vercel.app/privacy
 
 Governing law: Republic of Korea.
